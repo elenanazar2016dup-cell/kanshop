@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>kan.shop — Robux, геймпассы и Telegram Stars</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Unbounded:wght@600;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#052e1c;--deep:#0a3d27;--g:#10c46c;--g2:#0a8f4e;--lime:#c8f04b;--mint:#e8f8ee;--card:#fff;--line:#d3ebdc;--mut:#527562;--red:#d92d20;--amb:#f5b50a;--sh:0 10px 30px -12px rgba(5,80,40,.25)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;color:var(--ink);font:16px/1.55 Manrope,system-ui,sans-serif;background:radial-gradient(900px 500px at 90% -5%,#c9f3d8,transparent),radial-gradient(700px 400px at -5% 30%,#dff7a8aa,transparent),var(--mint);min-height:100vh}
+h1,h2,h3,.logo{font-family:Unbounded,sans-serif;margin:0;line-height:1.12}h2{font-size:clamp(22px,3vw,30px);margin-bottom:6px}
+a{color:var(--g2)}
+.top{position:sticky;top:10px;z-index:6;margin:10px 3vw 0;padding:8px 10px 8px 20px;display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;background:#ffffffcc;backdrop-filter:blur(14px);border:1px solid var(--line);border-radius:22px;box-shadow:var(--sh)}
+.logo{font-size:21px;text-decoration:none;color:var(--ink)}.logo i{font-style:normal;color:var(--g)}
+nav{display:flex;gap:2px;flex:1;flex-wrap:wrap}nav a{color:var(--mut);text-decoration:none;font-weight:700;padding:8px 14px;border-radius:14px;position:relative}
+nav a:hover{background:var(--mint)}nav a.on{background:var(--ink);color:var(--lime)}
+.bd{background:var(--red);color:#fff;border-radius:99px;font-size:11px;padding:1px 6px;margin-left:5px}
+.btn,button{font:inherit;font-weight:800;cursor:pointer;border:0;color:#fff;padding:11px 20px;border-radius:14px;background:linear-gradient(135deg,var(--g),var(--g2));box-shadow:0 8px 18px -8px var(--g2);transition:.15s}
+.btn,a.btn{text-decoration:none;display:inline-block;color:#fff}button:hover,.btn:hover{transform:translateY(-2px)}
+.ghost{background:#fff;color:var(--g2);border:2px solid var(--line);box-shadow:none}.red{background:linear-gradient(135deg,#f04438,var(--red))}.sm{padding:6px 12px;font-size:13px;border-radius:10px}
+:focus-visible{outline:3px solid var(--lime);outline-offset:2px}
+main{padding:26px 3vw 50px;max-width:1220px;margin:auto}
+#ann{background:var(--ink);color:var(--lime);text-align:center;padding:8px;font-weight:700;font-size:14px;margin-top:10px}
+.hero{position:relative;overflow:hidden;border-radius:34px;background:linear-gradient(135deg,#04251a,#0a5c37 60%,#12a35d);color:#fff;padding:clamp(28px,5vw,64px);display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center}
+.hero:before,.hero:after{content:"";position:absolute;border-radius:50%;filter:blur(50px);opacity:.55}
+.hero:before{width:380px;height:380px;background:#b8f03c;right:-80px;top:-120px}.hero:after{width:300px;height:300px;background:#10c46c;left:30%;bottom:-160px}
+.hero>*{position:relative;z-index:1}.hero h1{font-size:clamp(42px,7.5vw,88px);font-weight:800;letter-spacing:-3px}.hero h1 i{font-style:normal;color:var(--lime)}
+.hero p{font-size:18px;color:#cdeedb;max-width:48ch}.hero .btn.ghost{background:#ffffff1a;border-color:#ffffff40;color:#fff}
+.phone{background:#ffffff14;border:1px solid #ffffff30;backdrop-filter:blur(10px);border-radius:26px;padding:16px;display:grid;gap:8px;transform:rotate(2deg)}
+.stats{display:flex;gap:28px;flex-wrap:wrap;margin-top:26px}.stats b{font:800 28px Unbounded;display:block;color:var(--lime)}.stats span{font-size:13px;color:#a9d9bf}
+.strip{overflow:hidden;margin:20px 0;border-radius:16px;background:var(--ink);color:var(--lime);font-weight:800;padding:12px 0;white-space:nowrap}
+.strip div{display:inline-block;padding-left:100%;animation:mq 30s linear infinite}@keyframes mq{to{transform:translateX(-100%)}}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:20px;box-shadow:var(--sh)}
+.feat{transition:.2s}.feat:hover{transform:translateY(-4px);border-color:var(--g)}.ic{font-size:30px;width:56px;height:56px;border-radius:16px;display:grid;place-items:center;background:var(--mint);margin-bottom:10px}
+.pack{text-align:left;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:22px;padding:18px;display:grid;gap:3px;box-shadow:var(--sh)}
+.pack:hover{border-color:var(--g);background:#f6fff9}.pack b{font:800 28px Unbounded}.pack small{color:var(--mut)}.pack span{color:var(--g2);font-weight:800;font-size:18px}
+.tabs{display:inline-flex;gap:4px;padding:5px;background:#fff;border:1px solid var(--line);border-radius:18px;margin:14px 0;flex-wrap:wrap}
+.tabs button{background:transparent;color:var(--mut);box-shadow:none;padding:9px 16px}.tabs button.on{background:var(--ink);color:var(--lime)}
+.game{background:#fff;color:var(--ink);border:2px solid var(--line);border-radius:18px;padding:12px;text-align:center;box-shadow:none;display:grid;gap:2px}
+.game em{font-style:normal;font-size:32px}.game.on{border-color:var(--g);background:var(--mint)}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0 12px}.chips button{background:var(--mint);color:var(--g2);box-shadow:none;padding:6px 12px;font-size:13px}
+input,select,textarea{font:inherit;width:100%;padding:11px 13px;border:2px solid var(--line);border-radius:13px;background:#fff;color:var(--ink)}
+input:focus,select:focus,textarea:focus{border-color:var(--g);outline:0}
+label{display:grid;gap:4px;font-weight:700;font-size:14px;margin-bottom:10px}.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.note{background:#f3ffc7;border:1px solid #dcef8a;border-radius:14px;padding:11px 15px;margin:12px 0;font-size:14px}
+.tag{display:inline-block;background:var(--mint);color:var(--g2);padding:2px 10px;border-radius:99px;font-size:12px;font-weight:800}
+.t-new,.t-open{background:#fff4d6;color:#8a5a00}.t-paid,.t-wait{background:#dbeafe;color:#1d4ed8}.t-done{background:#d1fadf;color:#067647}.t-cancel,.t-closed{background:#eee;color:#555}.t-ban{background:#fee4e2;color:var(--red)}.t-high{background:#fee4e2;color:var(--red)}
+table{width:100%;border-collapse:collapse}th,td{padding:10px;text-align:left;border-bottom:1px solid var(--line);font-size:14px;vertical-align:middle}th{color:var(--mut);font-size:12px}
+.wrap{overflow-x:auto}
+.adm{display:grid;grid-template-columns:220px 1fr;gap:18px;align-items:start}.side{position:sticky;top:90px;display:grid;gap:4px}
+.side button{background:transparent;color:var(--ink);box-shadow:none;text-align:left}.side button.on{background:var(--ink);color:var(--lime)}
+.kpi{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px;margin:12px 0}.kpi .card{padding:14px}.kpi b{font:800 26px Unbounded;display:block}.kpi span{color:var(--mut);font-size:13px}
+.bars{display:flex;gap:10px;align-items:flex-end;height:140px;margin-top:10px}.bars div{flex:1;background:linear-gradient(var(--g),var(--g2));border-radius:8px 8px 0 0;position:relative;min-height:4px}.bars span{position:absolute;bottom:-20px;left:0;right:0;text-align:center;font-size:11px;color:var(--mut)}
+.inbox{display:grid;grid-template-columns:330px 1fr;gap:14px;align-items:start}.list{display:grid;gap:8px;max-height:640px;overflow:auto}
+.it{background:#fff;border:2px solid var(--line);border-radius:16px;padding:10px 12px;color:var(--ink);box-shadow:none;text-align:left;font-weight:500}.it.on{border-color:var(--g)}
+.steps{display:flex;gap:4px;margin:10px 0}.steps i{flex:1;height:8px;border-radius:9px;background:var(--line)}.steps i.on{background:var(--g)}
+#msgs{height:400px;overflow-y:auto;background:#f7fdf9;border:1px solid var(--line);border-radius:18px;padding:14px;display:flex;flex-direction:column;gap:8px}
+.m{max-width:78%;background:#fff;border:1px solid var(--line);padding:8px 12px;border-radius:16px 16px 16px 4px;word-wrap:anywhere}.m b{display:block;font-size:12px;color:var(--g2)}.m i{display:block;font-size:11px;color:var(--mut);font-style:normal}
+.m.own{align-self:flex-end;background:linear-gradient(135deg,var(--g),var(--g2));color:#fff;border:0;border-radius:16px 16px 4px 16px}.m.own b,.m.own i{color:#d6ffe6}
+.m.staff{background:var(--ink);color:#fff;border:0}.m.staff b{color:var(--lime)}.m.staff i{color:#9cc9b0}.m.sys{align-self:center;background:#f3ffc7;border-color:#dcef8a;font-size:13px}.m.note{align-self:center;background:#fff4d6;border-style:dashed;border-color:var(--amb);max-width:90%}
+.send{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}.send input{flex:1;min-width:160px}
+#modal{position:fixed;inset:0;background:#052e1c99;backdrop-filter:blur(4px);display:none;place-items:center;z-index:9;padding:16px}#modal.open{display:grid}#modal .card{width:min(460px,100%);max-height:92vh;overflow:auto}
+#toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:var(--ink);color:var(--lime);padding:12px 22px;border-radius:14px;font-weight:700;display:none;z-index:20;box-shadow:var(--sh)}
+details{background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px 16px;margin-bottom:8px}summary{font-weight:800;cursor:pointer}
+footer{padding:24px 5vw;color:var(--mut);text-align:center;font-size:14px}
+@media(max-width:860px){.hero,.adm,.inbox{grid-template-columns:1fr}.side{position:static;grid-auto-flow:column;overflow:auto}}
+@media(prefers-reduced-motion:reduce){.strip div{animation:none;padding:0}}
+
+.hero h1{text-shadow:0 2px 0 #0b7f47,0 4px 0 #086a3b,0 6px 0 #06512d,0 16px 26px #0007}
+.scene{position:relative;perspective:1100px;height:330px;display:grid;place-items:center}
+.tilt{transform-style:preserve-3d;transition:transform .15s}
+.stage{position:relative;width:200px;height:200px;transform-style:preserve-3d;animation:spin 20s linear infinite}
+@keyframes spin{from{transform:rotateX(-20deg) rotateY(0)}to{transform:rotateX(-20deg) rotateY(360deg)}}
+.face{position:absolute;inset:0;display:grid;place-items:center;font-size:76px;border-radius:24px;border:2px solid #ffffff66;background:linear-gradient(135deg,#ffffff40,#10c46c88);box-shadow:inset 0 0 40px #ffffff40,0 0 30px #b8f03c55}
+.f1{transform:translateZ(100px)}.f2{transform:rotateY(90deg) translateZ(100px)}.f3{transform:rotateY(180deg) translateZ(100px)}.f4{transform:rotateY(-90deg) translateZ(100px)}.f5{transform:rotateX(90deg) translateZ(100px)}.f6{transform:rotateX(-90deg) translateZ(100px)}
+.coin{position:absolute;width:66px;height:66px;border-radius:50%;display:grid;place-items:center;font:800 17px Unbounded;color:#6b4300;background:radial-gradient(circle at 30% 28%,#fffbb8,#f5b50a 62%,#a86b00);box-shadow:0 12px 22px #0007,inset 0 -5px 8px #a86b0088;animation:fl 5s ease-in-out infinite alternate}
+@keyframes fl{to{transform:translateY(-20px) rotate(14deg)}}
+.shadow{position:absolute;bottom:14px;width:190px;height:26px;border-radius:50%;background:radial-gradient(#0008,transparent 70%)}
+.btn,button:not([class]){box-shadow:0 5px 0 #06703a,0 14px 20px -8px rgba(5,80,40,.55)}
+.btn:hover,button:not([class]):hover{transform:translateY(-2px)}.btn:active,button:not([class]):active{transform:translateY(4px);box-shadow:0 1px 0 #06703a}
+.btn.ghost{box-shadow:none}button.red{box-shadow:0 4px 0 #a3190f}
+.card{box-shadow:0 1px 0 #fff inset,0 2px 0 var(--line),0 16px 30px -14px rgba(5,80,40,.35)}
+.feat,.pack,.game{transition:transform .12s ease-out,border-color .2s;transform-style:preserve-3d;will-change:transform}
+.pack b,.feat h3{text-shadow:0 2px 0 #d3ebdc}
+.ic{box-shadow:0 5px 0 #c3e3cf,0 10px 14px -6px #0a8f4e66}
+@media(prefers-reduced-motion:reduce){.stage,.coin{animation:none}}
+@media(max-width:860px){.scene{height:280px}}
+</style></head><body>
+<div id="ann" hidden></div>
+<header class="top"><a class="logo" href="#/home">kan<i>.shop</i></a><nav id="nav"></nav><div id="acc" class="row"></div></header>
+<main id="app"></main><footer>kan.shop — мы никогда не просим пароль от аккаунта Roblox или Telegram.</footer>
+<div id="modal"></div><div id="toast"></div>
+<script>
+const BOT_URL='https://t.me/kanshop_oplatabot';
+const paymentCode=()=> 'KS'+Array.from(crypto.getRandomValues(new Uint8Array(6)),b=>('0'+(b%36).toString(36)).slice(-1)).join('').toUpperCase();
+const botPayUrl=code=>BOT_URL+'?start=pay_'+encodeURIComponent(code);
+const CFG={
+  FIREBASE_URL:"", // URL Firebase Realtime Database — нужен, чтобы чаты и аккаунты были общими на всех устройствах
+  ADMIN:"kanery",ADMIN_SALT:"kan.shop/admin",ADMIN_HASH:"s2i9qzJ/7mh7pEnlDbWAWXoRrmn8elPOn8B+yky//2I=",DB_KEY:"JiA_bpvOIROLxaU7NaJb2_ydj3_7c3wX",
+  RATE:{fast:1.1,slow:0.85},GP:1.3,STAR:1.7,WARN_BAN:3
+};
+const RANKS={user:['Новичок',0],client:['Клиент',3],vip:['VIP',5],mod:['Модератор',5],admin:['Админ',0]};
+const GAMES=[['Ink Game','🦑'],['Blox Fruits','🍇'],['Grow a Garden','🌱'],['Brookhaven','🏠'],['Adopt a Pet','🐶'],['Murder Mystery 2','🔪'],['Pet Simulator 99','🐾'],['Steal a Brainrot','🧠'],['Dead Rails','🚂'],['Rivals','🎯'],['Другая игра','🎮']];
+const ST={new:'Ждёт оплаты',paid:'Оплачен',done:'Выполнен',cancel:'Отменён',open:'Ждёт ответа',wait:'Ждёт клиента',closed:'Закрыт'};
+const CANNED={'Реквизиты':'Привет! Реквизиты для оплаты: ____. После оплаты пришлите чек сюда.','Жду чек':'Жду чек об оплате, как только придёт — сразу выдам.','Нужен ник':'Подскажите, пожалуйста, ваш точный ник.','Выдано':'Готово, заказ выдан! Проверьте, пожалуйста. Спасибо за покупку!','Решено':'Рад, что удалось решить. Закрываю обращение, пишите, если что-то ещё понадобится.'};
+const $=s=>document.querySelector(s),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let db={};const S={user:localStorage.getItem('kan_user'),rb:'fast',adm:'dash',game:'Ink Game',tf:'all',q:'',of:'all'};
+const url=()=>CFG.FIREBASE_URL.replace(/\/$/,'')+'/kanshop.json';
+const enc=new TextEncoder(),dec=new TextDecoder();
+const b64=a=>{let s='',u=new Uint8Array(a);for(let i=0;i<u.length;i+=8192)s+=String.fromCharCode(...u.subarray(i,i+8192));return btoa(s)},ub=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
+let KEY;const key=async()=>KEY||(KEY=await crypto.subtle.deriveKey({name:'PBKDF2',salt:enc.encode('kan.shop/db'),iterations:200000,hash:'SHA-256'},await crypto.subtle.importKey('raw',enc.encode(CFG.DB_KEY),'PBKDF2',false,['deriveKey']),{name:'AES-GCM',length:256},false,['encrypt','decrypt']));
+async function seal(o){const iv=crypto.getRandomValues(new Uint8Array(12));return b64(iv)+'.'+b64(await crypto.subtle.encrypt({name:'AES-GCM',iv},await key(),enc.encode(JSON.stringify(o))))}
+async function open(t){const [i,c]=t.split('.');return JSON.parse(dec.decode(await crypto.subtle.decrypt({name:'AES-GCM',iv:ub(i)},await key(),ub(c))))}
+const hashPw=async(p,salt)=>b64(await crypto.subtle.deriveBits({name:'PBKDF2',salt:enc.encode(salt),iterations:150000,hash:'SHA-256'},await crypto.subtle.importKey('raw',enc.encode(p),'PBKDF2',false,['deriveBits']),256));
+const ver=async t=>b64(await crypto.subtle.digest('SHA-256',enc.encode('v:'+t)));
+async function load(){let raw=null,d=null,bad=false;try{raw=CFG.FIREBASE_URL?await (await fetch(url())).json():JSON.parse(localStorage.getItem('kanshop')||'null')}catch(e){}
+ if(typeof raw=='string'){try{d=await open(raw)}catch(e){bad=true}}else d=raw;
+ db=Object.assign({users:{},orders:[],tickets:[],promos:{},settings:{}},d||{});['orders','tickets'].forEach(k=>db[k]=db[k]||[]);['users','promos','settings'].forEach(k=>db[k]=db[k]||{});
+ if(bad)db._bad=true;db.users[CFG.ADMIN]={...(db.users[CFG.ADMIN]||{at:Date.now()}),salt:CFG.ADMIN_SALT,hash:CFG.ADMIN_HASH,rank:'admin',ban:null};
+ if(S.user){const u=db.users[S.user],t=localStorage.getItem('kan_tok');if(!u||!t||await ver(t)!=u.hash){S.user=null;localStorage.removeItem('kan_user');localStorage.removeItem('kan_tok')}}}
+async function save(){if(db._bad)return;const s=await seal(db);if(CFG.FIREBASE_URL)await fetch(url(),{method:'PUT',body:JSON.stringify(s)});else localStorage.setItem('kanshop',JSON.stringify(s))}
+const mutate=async f=>{await load();if(db._bad){toast('Неверный ключ шифрования базы');return}const r=f(db);await save();return r};
+const me=()=>S.user&&db.users[S.user],isS=r=>['admin','mod'].includes(r),staff=()=>isS(me()?.rank),owner=()=>me()?.rank=='admin';
+const staffList=()=>Object.entries(db.users).filter(([n,u])=>isS(u.rank)).map(e=>e[0]);
+const price=(n,p=0)=>Math.ceil(n*(1-RANKS[me()?.rank||'user'][1]/100)*(1-p/100)),fmt=n=>n.toLocaleString('ru-RU')+' ₽';
+const tm=t=>new Date(t).toLocaleString('ru',{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'});
+const uid=p=>p+Date.now().toString(36).toUpperCase().slice(-5)+Math.floor(Math.random()*90+10);
+const modal=h=>{$('#modal').innerHTML=`<div class="card">${h}</div>`;$('#modal').classList.add('open')},close=()=>$('#modal').classList.remove('open');
+const toast=t=>{const e=$('#toast');e.textContent=t;e.style.display='block';clearTimeout(toast.t);toast.t=setTimeout(()=>e.style.display='none',2600)};
+const tag=s=>`<span class="tag t-${s}">${ST[s]||s}</span>`;
+const seen=()=>JSON.parse(localStorage.getItem('kan_seen')||'{}'),mark=o=>{const s=seen();s[o.id]=(o.msgs||[]).length;localStorage.setItem('kan_seen',JSON.stringify(s))};
+const unread=o=>{const m=o.msgs||[],l=m[m.length-1];return l&&l.f!=S.user&&!(l.note&&!staff())&&m.length>(seen()[o.id]||0)};
+const msgs=m=>(m||[]).filter(x=>!x.note||staff()).map(x=>{const s=db.users[x.f]?.rank;return `<div class="m ${x.note?'note':x.f=='sys'?'sys':x.f==S.user?'own':isS(s)?'staff':''}"><b>${x.f=='sys'?'система':(x.note?'🔒 заметка · ':'')+esc(x.f)+(isS(s)?' · '+RANKS[s][0]:'')}</b>${esc(x.t)}<i>${tm(x.at)}</i></div>`}).join('');
+
+// ---------- chat
+function chatBox(k,o){const t=k=='ticket',sl=staffList(),stt=t?['open','wait','closed']:['new','paid','done','cancel'];mark(o);
+ const ctl=staff()?`<div class="row" style="margin:8px 0"><select data-ch="${t?'tst':'ost'}" data-id="${o.id}" style="width:auto">${stt.map(s=>`<option value="${s}" ${o.status==s?'selected':''}>${ST[s]}</option>`).join('')}</select>
+ ${t?`<select data-ch="prio" data-id="${o.id}" style="width:auto"><option value="norm">Обычный</option><option value="high" ${o.prio=='high'?'selected':''}>🔥 Срочный</option></select>
+ <select data-ch="asg" data-id="${o.id}" style="width:auto"><option value="">Не назначен</option>${sl.map(n=>`<option ${o.assignee==n?'selected':''}>${esc(n)}</option>`).join('')}</select>
+ <button class="sm ${o.status=='closed'?'':'red'}" data-act="tclose" data-id="${o.id}">${o.status=='closed'?'Открыть снова':'Закрыть'}</button>`:''}</div>`:`<p>${tag(o.status)}</p>`;
+ const steps=!t?`<div class="steps">${['new','paid','done'].map((s,i)=>`<i class="${o.status=='cancel'?'':i<=['new','paid','done'].indexOf(o.status)?'on':''}"></i>`).join('')}</div>`:'';
+ return `<h3 style="font-size:20px">${esc(o.title||o.subject)}</h3><p style="margin:4px 0">${o.id} · <b>${esc(o.user)}</b>${o.contact?` · ${esc(o.contact)}`:''}${o.link?` · <a href="${esc(o.link)}" target="_blank" rel="noopener noreferrer">ссылка</a>`:''}${o.price?` · ${fmt(o.price)}`:''}${o.assignee?` · 👤 ${esc(o.assignee)}`:''}</p>${!t&&o.paymentCode?`<div class="note"><b>Код оплаты: ${esc(o.paymentCode)}</b><br>Передайте его боту для оплаты. <a href="${esc(botPayUrl(o.paymentCode))}" target="_blank" rel="noopener noreferrer">Оплатить через Telegram-бота →</a></div>`:''}${steps}${ctl}
+ <div id="msgs">${msgs(o.msgs)}</div><form class="send" data-form="msg" data-k="${k}" data-id="${o.id}">
+ ${staff()?`<select data-ch="canned" style="width:auto"><option value="">Шаблон…</option>${Object.keys(CANNED).map(c=>`<option>${c}</option>`).join('')}</select>`:''}
+ <input name="t" required autocomplete="off" placeholder="Сообщение…">${staff()&&t?'<label class="row" style="margin:0"><input type="checkbox" name="note" style="width:auto"> заметка</label>':''}<button>Отправить</button></form>`}
+
+// ---------- views
+const V={
+home:()=>`<section class="hero"><div><h1>kan<i>.shop</i></h1><p>Robux, геймпассы и Telegram Stars. Выбираешь товар — сразу открывается личный чат с продавцом, и он ведёт тебя до самой выдачи.</p>
+<p class="row"><a class="btn" style="background:var(--lime);color:var(--ink)" href="#/roblox">Купить Robux</a><a class="btn ghost" href="#/tg">Telegram Stars</a></p>
+<div class="stats"><div><b>${db.orders.filter(o=>o.status=='done').length}</b><span>выполнено заказов</span></div><div><b>${Object.keys(db.users).length}</b><span>покупателей</span></div><div><b>24/7</b><span>чат и поддержка</span></div></div></div>
+<div><div class="scene"><div class="tilt"><div class="stage"><div class="face f1">🎟️</div><div class="face f2">⭐</div><div class="face f3">💎</div><div class="face f4">⚡</div><div class="face f5">🎮</div><div class="face f6">👑</div></div></div><div class="coin" style="left:6%;top:12%">R$</div><div class="coin" style="right:8%;top:58%;animation-delay:-2s">⭐</div><div class="coin" style="left:18%;bottom:6%;width:50px;height:50px;animation-delay:-3s">R$</div><div class="shadow"></div></div><div class="phone"><div class="m sys">Заказ K7F3A21 создан</div><div class="m"><b>kanery · Админ</b>Привет! Реквизиты отправил, жду чек.</div><div class="m own"><b>ты</b>Оплатил, ник Player_01</div><div class="m"><b>kanery · Админ</b>Готово, Robux выданы 🎉</div></div></div></section>
+<div class="strip"><div>${GAMES.map(g=>g[1]+' '+g[0]).join(' &nbsp;•&nbsp; ')} &nbsp;•&nbsp; Robux &nbsp;•&nbsp; Telegram Stars</div></div>
+<h2>Что у нас есть</h2><div class="grid" style="margin:14px 0 28px">
+<div class="card feat"><div class="ic">⚡</div><h3>Robux моментально</h3><p>Выдача сразу после оплаты.</p></div>
+<div class="card feat"><div class="ic">🐢</div><h3>Robux медленно</h3><p>Дешевле: выдача за 5–7 дней.</p></div>
+<div class="card feat"><div class="ic">🎟️</div><h3>Геймпассы</h3><p>Ink Game, Blox Fruits и ещё 10 игр.</p></div>
+<div class="card feat"><div class="ic">⭐</div><h3>Telegram Stars</h3><p>Звёзды на ваш @username.</p></div>
+<div class="card feat"><div class="ic">👑</div><h3>Ранги и промокоды</h3><p>Клиент −3%, VIP −5% и скидки по кодам.</p></div>
+<div class="card feat"><div class="ic">💬</div><h3>Личный чат</h3><p>Каждый заказ — отдельная переписка с продавцом.</p></div></div>
+<h2>Вопросы</h2><div style="margin-top:12px"><details><summary>Нужен ли пароль от аккаунта?</summary><p>Нет, никогда. Для Robux нужен только ник, для геймпасса — ссылка на него.</p></details>
+<details><summary>Как оплатить?</summary><p>После оформления продавец пришлёт реквизиты в чат заказа.</p></details>
+<details><summary>Чем отличаются быстрые и медленные Robux?</summary><p>Быстрые выдаются сразу после оплаты, медленные дешевле и приходят за 5–7 дней.</p></details></div>`,
+roblox:()=>{const k=S.rb,t=(id,n)=>`<button class="${k==id?'on':''}" data-act="rb" data-k="${id}">${n}</button>`;let b='';
+ if(k=='gp')b=`<h3>1. Выберите игру</h3><div class="grid" style="grid-template-columns:repeat(auto-fill,minmax(130px,1fr));margin:12px 0">${GAMES.map(([n,e])=>`<button class="game ${S.game==n?'on':''}" data-act="game" data-n="${esc(n)}"><em>${e}</em>${n}</button>`).join('')}</div>
+ <form class="card" data-form="gp" style="max-width:560px"><h3>2. Геймпасс — ${esc(S.game)}</h3><label style="margin-top:12px">Ссылка на геймпасс<input name="link" required placeholder="https://www.roblox.com/game-pass/..."></label>
+ <label>Цена в Robux<input name="rb" id="rbp" type="number" min="1" required></label><div class="chips">${[99,199,399,799,1499].map(n=>`<button type="button" data-act="chip" data-n="${n}">${n} R</button>`).join('')}</div>
+ <p>Мы купим геймпасс на ваш аккаунт. ${CFG.GP} ₽ за 1 Robux его цены.</p><button>Дальше</button></form>`;
+ else b=`<div class="note">${k=='fast'?'⚡ Моментально: выдача сразу после оплаты.':'🐢 Медленно: дешевле, выдача за 5–7 дней.'} ${CFG.RATE[k]} ₽ за 1 Robux.</div><div class="grid">${[100,400,800,1700,4500,10000].map(n=>`<button class="pack" data-act="buy" data-kind="${k}" data-q="${n}"><small>Robux</small><b>${n.toLocaleString('ru')}</b><span>${fmt(price(n*CFG.RATE[k]))}</span></button>`).join('')}</div>${custom(k)}`;
+ return `<h2>Roblox</h2><div class="tabs">${t('fast','⚡ Моментально')}${t('slow','🐢 Медленно')}${t('gp','🎟️ Геймпассы')}</div>${b}`},
+tg:()=>`<h2>Telegram Stars</h2><div class="note">⭐ Звёзды приходят на ваш @username. ${CFG.STAR} ₽ за 1 звезду.</div><div class="grid">${[50,100,250,500,1000,2500].map(n=>`<button class="pack" data-act="buy" data-kind="tg" data-q="${n}"><small>Stars</small><b>${n.toLocaleString('ru')}</b><span>${fmt(price(n*CFG.STAR))}</span></button>`).join('')}</div>${custom('tg')}`,
+support:()=>`<h2>Поддержка</h2><div class="card" style="max-width:620px;margin:14px 0"><div class="ic">🤖</div><h3>Поддержка в Telegram</h3><p>Нажмите кнопку ниже, чтобы открыть нашего Telegram-бота. По вопросам оплаты укажите уникальный код заказа, который отображается в вашем заказе.</p><a class="btn" href="${BOT_URL}" target="_blank" rel="noopener noreferrer">Открыть @kanshop_oplatabot</a></div>`,
+me:()=>{if(!me())return V.support();const u=me(),l=db.orders.filter(o=>o.user==S.user).reverse();
+ return `<h2>Профиль: ${esc(S.user)}</h2><p>Ранг: <span class="tag">${RANKS[u.rank||'user'][0]}</span> · скидка ${RANKS[u.rank||'user'][1]}%${(u.warns||[]).length?` · <span class="tag t-ban">предупреждений: ${u.warns.length}/${CFG.WARN_BAN}</span>`:''}</p>
+ <h3 style="margin:16px 0 12px">Мои заказы</h3><div class="grid">${l.map(o=>`<a class="card feat" href="#/chat/order/${o.id}" style="text-decoration:none;color:inherit"><b>${esc(o.title)}</b> ${unread(o)?'<span class="bd">новое</span>':''}<br>${fmt(o.price)} ${tag(o.status)}<br><small>${o.id} · ${tm(o.at)}</small></a>`).join('')||'<p>Заказов пока нет.</p>'}</div>`},
+chat:(k,id)=>{const o=(k=='order'?db.orders:db.tickets).find(x=>x.id==id);if(!o||(o.user!=S.user&&!staff()))return '<p>Чат не найден.</p>';
+ return `<p><a href="#/${staff()?'admin':k=='order'?'me':'support'}">← Назад</a></p><div class="card" style="max-width:820px">${chatBox(k,o)}</div>`},
+admin:()=>{const a=S.adm,tb=(id,n,b)=>`<button class="${a==id?'on':''}" data-act="adm" data-k="${id}">${n}${b?`<span class="bd">${b}</span>`:''}</button>`,
+ O=db.orders,T=db.tickets,done=O.filter(o=>o.status=='done'),nt=T.filter(t=>t.status=='open').length;let b='';
+ if(a=='dash'){const days=[...Array(7)].map((_,i)=>{const d=new Date(Date.now()-(6-i)*864e5);return [d.toLocaleDateString('ru',{weekday:'short'}),O.filter(o=>new Date(o.at).toDateString()==d.toDateString()).length]}),mx=Math.max(1,...days.map(d=>d[1]));
+  b=`<div class="kpi">${[['Выручка',fmt(done.reduce((s,o)=>s+o.price,0))],['Заказов',O.length],['Ждут оплаты',O.filter(o=>o.status=='new').length],['Тикетов открыто',nt],['Пользователей',Object.keys(db.users).length],['В бане',Object.values(db.users).filter(u=>u.ban).length]].map(([n,v])=>`<div class="card"><b>${v}</b><span>${n}</span></div>`).join('')}</div>
+  <div class="card"><h3 style="font-size:16px">Заказы за 7 дней</h3><div class="bars" style="margin-bottom:24px">${days.map(d=>`<div style="height:${d[1]/mx*100}%"><span>${d[0]} · ${d[1]}</span></div>`).join('')}</div></div>`}
+ if(a=='orders'){const l=[...O].reverse().filter(o=>(S.of=='all'||o.status==S.of)&&(!S.q||(o.user+o.id+o.title+o.contact).toLowerCase().includes(S.q.toLowerCase())));
+  b=`<div class="row" style="margin-bottom:10px"><input data-ch="q" value="${esc(S.q)}" placeholder="Поиск: ник, ID, товар…" style="max-width:280px"><select data-ch="of" style="width:auto"><option value="all">Все статусы</option>${['new','paid','done','cancel'].map(s=>`<option value="${s}" ${S.of==s?'selected':''}>${ST[s]}</option>`).join('')}</select></div>
+  <div class="card wrap"><table><tr><th>ID<th>Клиент<th>Товар<th>Сумма<th>Код оплаты<th>Статус<th></tr>${l.map(o=>`<tr><td>${o.id}<td>${esc(o.user)}<td>${esc(o.title)}<br><small>${esc(o.contact)}${o.code?' · промо '+esc(o.code):''}</small><td>${fmt(o.price)}<td><b>${esc(o.paymentCode||'—')}</b><br>${o.paymentCode?`<a href="${esc(botPayUrl(o.paymentCode))}" target="_blank" rel="noopener noreferrer">Открыть бота</a>`:''}<td>${tag(o.status)}<td><a href="#/chat/order/${o.id}">Чат ${unread(o)?'🔴':''}</a></tr>`).join('')||'<tr><td colspan=6>Ничего нет'}</table></div>`}
+ if(a=='inbox'){const l=[...T].reverse().filter(t=>S.tf=='all'||(S.tf=='mine'?t.assignee==S.user:S.tf=='closed'?t.status=='closed':t.status!='closed')),cur=T.find(t=>t.id==S.tk);
+  b=`<div class="row" style="margin-bottom:10px">${[['all','Все'],['open','Активные'],['mine','Мои'],['closed','Закрытые']].map(([k,n])=>`<button class="sm ${S.tf==k?'':'ghost'}" data-act="tf" data-k="${k}">${n}</button>`).join('')}</div>
+  <div class="inbox"><div class="list">${l.map(t=>`<button class="it ${S.tk==t.id?'on':''}" data-act="tk" data-id="${t.id}"><b>${t.prio=='high'?'🔥 ':''}${esc(t.subject)}</b> ${unread(t)?'🔴':''}<br><small>${esc(t.user)} · ${tm(t.at)}</small><br>${tag(t.status)} ${t.assignee?`<small>👤 ${esc(t.assignee)}</small>`:''}</button>`).join('')||'<p>Тикетов нет.</p>'}</div>
+  <div class="card">${cur?chatBox('ticket',cur):'<p>Выберите тикет слева.</p>'}</div></div>`}
+ if(a=='users'){const l=Object.entries(db.users).filter(([n])=>n.toLowerCase().includes(S.q.toLowerCase()));
+  b=`<input data-ch="q" value="${esc(S.q)}" placeholder="Поиск пользователя…" style="max-width:280px;margin-bottom:10px"><div class="card wrap"><table><tr><th>Ник<th>Ранг<th>Варны<th>Заказов<th>Статус<th></tr>${l.map(([n,u])=>`<tr><td><b>${esc(n)}</b><br><small>${tm(u.at)}</small><td>${owner()&&n!=CFG.ADMIN?`<select data-ch="rank" data-id="${esc(n)}">${Object.entries(RANKS).map(([k,v])=>`<option value="${k}" ${u.rank==k?'selected':''}>${v[0]}</option>`).join('')}</select>`:RANKS[u.rank||'user'][0]}<td>${(u.warns||[]).length}/${CFG.WARN_BAN}<td>${O.filter(o=>o.user==n).length}<td>${u.ban?`<span class="tag t-ban" title="${esc(u.ban.r)}">Бан</span>`:'ок'}
+  <td>${n==CFG.ADMIN?'':`<div class="row"><button class="sm ghost" data-act="warn" data-n="${esc(n)}">⚠ Варн</button>${(u.warns||[]).length?`<button class="sm ghost" data-act="unwarn" data-n="${esc(n)}">Снять</button>`:''}${owner()?(u.ban?`<button class="sm" data-act="unban" data-n="${esc(n)}">Разбан</button>`:`<button class="sm red" data-act="ban" data-n="${esc(n)}">Бан</button>`):''}</div>`}</tr>`).join('')}</table></div>`}
+ if(a=='promos')b=owner()?`<form class="card row" data-form="promo" style="margin-bottom:12px"><input name="c" placeholder="КОД" required style="max-width:160px"><input name="p" type="number" min="1" max="90" placeholder="Скидка %" required style="max-width:120px"><input name="u" type="number" min="1" placeholder="Лимит" value="50" style="max-width:100px"><button>Создать</button></form>
+  <div class="card wrap"><table><tr><th>Код<th>Скидка<th>Использовано<th></tr>${Object.entries(db.promos).map(([c,p])=>`<tr><td><b>${esc(c)}</b><td>${p.pct}%<td>${p.used||0}/${p.max}<td><button class="sm red" data-act="delpromo" data-n="${esc(c)}">Удалить</button></tr>`).join('')||'<tr><td colspan=4>Промокодов нет'}</table></div>`:'<p>Только для админа.</p>';
+ if(a=='set')b=owner()?`<form class="card" data-form="set" style="max-width:560px"><label>Объявление на всех страницах (пусто — скрыть)<input name="a" value="${esc(db.settings.announce||'')}" maxlength="140"></label><button>Сохранить</button></form><div class="card" style="max-width:560px;margin-top:12px"><h3 style="font-size:16px">Зашифрованный бэкап базы</h3><p>База шифруется AES-256. Скачивайте копию и храните отдельно от GitHub.</p><div class="row"><button data-act="exp">Скачать бэкап</button><input type="file" data-ch="imp" style="max-width:260px"></div></div>`:'<p>Только для админа.</p>';
+ return `<div class="adm"><div class="card side"><h3 style="font-size:15px;padding:6px 8px">Админ-панель</h3>${tb('dash','📊 Дашборд')}${tb('orders','🧾 Заказы',O.filter(o=>o.status=='new').length||'')}${tb('inbox','💬 Поддержка',nt||'')}${tb('users','👥 Пользователи')}${tb('promos','🏷️ Промокоды')}${tb('set','⚙️ Настройки')}</div><div>${b}</div></div>`}
+};
+const custom=k=>`<form class="row" data-form="custom" style="max-width:440px;margin-top:16px"><input type="hidden" name="kind" value="${k}"><input name="q" type="number" min="50" placeholder="Своё количество Robux (от 50)" required style="flex:1"><button>Купить</button></form>`;
+
+// ---------- render
+const route=()=>location.hash.replace('#/','').split('/');
+function badge(p){if(!me())return '';let n=0;if(p=='me')n=db.orders.filter(o=>o.user==S.user&&unread(o)).length;if(p=='support')n=db.tickets.filter(o=>o.user==S.user&&unread(o)).length;if(p=='admin')n=db.tickets.filter(t=>t.status=='open').length+db.orders.filter(o=>o.status=='new').length;return n?`<span class="bd">${n}</span>`:''}
+function render(){let [p,k,id]=route();p=p||'home';
+ const a=db.settings.announce;$('#ann').hidden=!a;$('#ann').textContent=a||'';
+ if(p=='admin'&&!staff()){location.replace('#/home');return}
+ const u=me();if(S.user&&!u){S.user=null;localStorage.removeItem('kan_user')}
+ $('#nav').innerHTML=[['home','О магазине'],['roblox','Roblox'],['tg','Telegram'],['support','Поддержка'],...(me()?[['me','Профиль']]:[]),...(staff()?[['admin','Админ']]:[])].map(([h,n])=>`<a href="#/${h}" class="${p==h?'on':''}">${n}${badge(h)}</a>`).join('');
+ $('#acc').innerHTML=me()?`<span><b>${esc(S.user)}</b> <span class="tag">${RANKS[me().rank||'user'][0]}</span></span><button class="ghost sm" data-act="out">Выйти</button>`:`<button data-act="auth">Войти</button>`;
+ if(me()?.ban){$('#app').innerHTML=`<div class="card" style="max-width:520px;margin:40px auto;text-align:center"><div class="ic" style="margin:auto;background:#fee4e2">🚫</div><h2>Аккаунт заблокирован</h2><p>Причина: <b>${esc(me().ban.r)}</b></p><p>Дата: ${tm(me().ban.at)}</p></div>`;return}
+ $('#app').innerHTML=p=='chat'?V.chat(k,id):(V[p]||V.home)();
+ const m=$('#msgs');if(m)m.scrollTop=m.scrollHeight}
+async function reg(f,login){const n=f.get('n').trim(),p=f.get('p'),err=m=>$('#err').textContent=m;await load();
+ const key=Object.keys(db.users).find(x=>x.toLowerCase()==n.toLowerCase());let tok;
+ if(login){const u=db.users[key];if(!u)return err('Неверный ник или пароль');tok=await hashPw(p,u.salt);if(await ver(tok)!=u.hash)return err('Неверный ник или пароль');S.user=key}
+ else{if(key)return err('Этот ник уже занят');if(!/^[A-Za-z0-9_]{3,20}$/.test(n))return err('Ник: 3–20 символов, латиница, цифры, _');if(p.length<6)return err('Пароль минимум 6 символов');
+  const salt=b64(crypto.getRandomValues(new Uint8Array(16)));tok=await hashPw(p,salt);const hash=await ver(tok);
+  const ok=await mutate(d=>{if(Object.keys(d.users).some(x=>x.toLowerCase()==n.toLowerCase()))return false;d.users[n]={salt,hash,rank:'user',at:Date.now(),warns:[],ban:null};return true});
+  if(!ok)return err('Не удалось создать аккаунт, попробуйте другой ник');S.user=n}
+ localStorage.setItem('kan_user',S.user);localStorage.setItem('kan_tok',tok);close();toast('Добро пожаловать, '+S.user+'!');render()}
+const authModal=(l=true)=>modal(`<h3>${l?'Вход':'Регистрация'}</h3><form data-form="${l?'login':'register'}" style="margin-top:14px"><label>Ник<input name="n" required></label><label>Пароль<input name="p" type="password" required></label><p id="err" style="color:var(--red);margin:0 0 8px"></p><div class="row"><button>${l?'Войти':'Создать аккаунт'}</button><button type="button" class="ghost" data-act="${l?'toreg':'tolog'}">${l?'Регистрация':'Есть аккаунт'}</button></div></form>`);
+function checkout(o,c=''){S.co=o;const t=price(o.base,o.pct||0);modal(`<h3>Оформление</h3><p style="margin:8px 0"><b>${esc(o.title)}</b></p><form data-form="order"><label>${o.kind=='tg'?'Ваш Telegram @username':'Ваш ник в Roblox'}<input name="c" value="${esc(c)}" required></label>
+ <label>Промокод<span class="row"><input id="pc" value="${esc(o.code||'')}" style="flex:1" placeholder="если есть"><button type="button" class="ghost sm" data-act="promo">Применить</button></span></label>
+ ${o.kind=='slow'?'<div class="note">Выдача в течение 5–7 дней.</div>':''}<p style="font:800 22px Unbounded">${fmt(t)}</p><div class="note">Оплата — после ответа продавца в чате заказа.</div><div class="row"><button>Создать заказ</button><button type="button" class="ghost" data-act="close">Отмена</button></div></form>`)}
+const reason=(t,f,n)=>modal(`<h3>${t}: ${esc(n)}</h3><form data-form="${f}" data-n="${esc(n)}" style="margin-top:12px"><label>Причина<textarea name="r" rows="3" required></textarea></label><div class="row"><button class="red">${t}</button><button type="button" class="ghost" data-act="close">Отмена</button></div></form>`);
+const A={close,auth:()=>authModal(),toreg:()=>authModal(false),tolog:()=>authModal(true),
+ out(){S.user=null;localStorage.removeItem('kan_user');localStorage.removeItem('kan_tok');location.hash='#/home';render()},rb(d){S.rb=d.k;render()},adm(d){S.adm=d.k;S.q='';render()},tf(d){S.tf=d.k;render()},tk(d){S.tk=d.id;render()},
+ game(d){S.game=d.n;render()},chip(d){$('#rbp').value=d.n},
+ buy(d){if(!me())return authModal();const q=+d.q,k=d.kind;checkout({kind:k,title:k=='tg'?`${q} Telegram Stars`:`${q} Robux (${k=='fast'?'моментально':'медленно'})`,base:q*(k=='tg'?CFG.STAR:CFG.RATE[k])})},
+ promo(){const c=$('#pc').value.trim().toUpperCase(),p=db.promos[c],o=S.co,v=document.querySelector('[name=c]').value;if(!p||(p.used||0)>=p.max){toast('Промокод не найден или закончился');return}o.pct=p.pct;o.code=c;checkout(o,v);toast(`Скидка ${p.pct}% применена`)},
+ warn(d){reason('Варн','warn',d.n)},ban(d){reason('Бан','ban',d.n)},
+ async exp(){if(!owner())return;await load();const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([await seal(db)],{type:'text/plain'}));a.download='kanshop-backup-'+new Date().toISOString().slice(0,10)+'.enc';a.click();toast('Бэкап скачан')},
+ async unwarn(d){await mutate(x=>{x.users[d.n].warns.pop()});toast('Варн снят');render()},
+ async unban(d){await mutate(x=>{x.users[d.n].ban=null});toast('Разбанен');render()},
+ async delpromo(d){await mutate(x=>{delete x.promos[d.n]});render()},
+ async tclose(d){await mutate(x=>{const t=x.tickets.find(i=>i.id==d.id),c=t.status!='closed';t.status=c?'closed':'open';t.msgs.push({f:'sys',t:c?`Тикет закрыт (${S.user})`:`Тикет открыт снова (${S.user})`,at:Date.now()})});render()}};
+const H={login:f=>reg(f,1),register:f=>reg(f,0),
+ custom(f){if(!me())return authModal();A.buy({q:Math.max(50,+f.get('q')),kind:f.get('kind')})},
+ gp(f){if(!me())return authModal();checkout({kind:'gp',title:`Геймпасс: ${S.game} (${f.get('rb')} R)`,base:f.get('rb')*CFG.GP,link:f.get('link')})},
+ async order(f){const o=S.co,id=uid('K'),payCode=paymentCode(),t=price(o.base,o.pct||0);if(me().ban)return;
+  await mutate(d=>{if(o.code&&d.promos[o.code])d.promos[o.code].used=(d.promos[o.code].used||0)+1;d.orders.push({id,paymentCode:payCode,user:S.user,kind:o.kind,title:o.title,price:t,code:o.code||'',contact:f.get('c').trim(),link:o.link||'',status:'new',at:Date.now(),msgs:[{f:'sys',t:'Заказ создан. Откройте Telegram-бота по ссылке в карточке заказа. Уникальный код оплаты: '+payCode,at:Date.now()}]})});close();toast('Заказ создан · код '+payCode);location.hash='#/chat/order/'+id},
+ async ticket(f){const id=uid('T');await mutate(d=>d.tickets.push({id,user:S.user,subject:f.get('s'),status:'open',prio:'norm',assignee:'',at:Date.now(),msgs:[{f:S.user,t:f.get('t'),at:Date.now()}]}));toast('Обращение отправлено');location.hash='#/chat/ticket/'+id},
+ async msg(f,el){const t=f.get('t').trim(),note=!!f.get('note'),k=el.dataset.k;if(!t)return;
+  await mutate(d=>{const o=(k=='order'?d.orders:d.tickets).find(x=>x.id==el.dataset.id),st=isS(d.users[S.user]?.rank);o.msgs.push({f:S.user,t,at:Date.now(),note:note&&st});
+   if(k=='ticket'&&!note){if(st){if(o.status!='closed')o.status='wait';if(!o.assignee)o.assignee=S.user}else o.status='open'}});el.reset();render()},
+ async warn(f,el){const n=el.dataset.n;await mutate(d=>{if(!isS(d.users[S.user]?.rank))return;const u=d.users[n];u.warns=u.warns||[];u.warns.push({r:f.get('r'),by:S.user,at:Date.now()});if(u.warns.length>=CFG.WARN_BAN)u.ban={r:`Авто-бан: ${CFG.WARN_BAN} предупреждения. Последнее: ${f.get('r')}`,by:'auto',at:Date.now()}});close();toast('Варн выдан');render()},
+ async ban(f,el){await mutate(d=>{if(d.users[S.user]?.rank=='admin'&&el.dataset.n!=CFG.ADMIN)d.users[el.dataset.n].ban={r:f.get('r'),by:S.user,at:Date.now()}});close();toast('Пользователь забанен');render()},
+ async promo(f){const c=f.get('c').trim().toUpperCase();await mutate(d=>{if(d.users[S.user]?.rank=='admin')d.promos[c]={pct:+f.get('p'),max:+f.get('u')||50,used:0}});toast('Промокод создан');render()},
+ async set(f){await mutate(d=>{if(d.users[S.user]?.rank=='admin')d.settings.announce=f.get('a')});toast('Сохранено');render()}};
+document.addEventListener('click',e=>{const t=e.target.closest('[data-act]');if(t)A[t.dataset.act]?.(t.dataset)});
+document.addEventListener('submit',e=>{e.preventDefault();H[e.target.dataset.form]?.(new FormData(e.target),e.target)});
+document.addEventListener('change',async e=>{const t=e.target,c=t.dataset.ch;if(!c)return;
+ if(c=='imp'){const f=t.files[0];if(!f||!owner())return;try{db=await open((await f.text()).trim());await save();await load();toast('Бэкап загружен');render()}catch(x){toast('Не удалось расшифровать файл')}return}
+ if(c=='q'||c=='of'){S[c]=t.value;return render()}
+ if(c=='canned'){const i=t.closest('form').t;i.value=CANNED[t.value]||'';i.focus();return}
+ await mutate(d=>{const me=d.users[S.user];if(!isS(me?.rank))return;const T=i=>d.tickets.find(x=>x.id==t.dataset.id);
+  if(c=='ost')d.orders.find(x=>x.id==t.dataset.id).status=t.value;if(c=='tst')T().status=t.value;if(c=='prio')T().prio=t.value;
+  if(c=='asg'){const x=T();x.assignee=t.value;x.msgs.push({f:'sys',t:t.value?`Тикет передан: ${t.value} (от ${S.user})`:'Назначение снято',at:Date.now()})}
+  if(c=='rank'&&me.rank=='admin'&&t.dataset.id!=CFG.ADMIN)d.users[t.dataset.id].rank=t.value});toast('Сохранено');render()});
+$('#modal').addEventListener('click',e=>{if(e.target.id=='modal')close()});
+addEventListener('hashchange',()=>{close();render();scrollTo(0,0)});
+setInterval(async()=>{await load();const a=document.activeElement;if(/INPUT|SELECT|TEXTAREA/.test(a?.tagName))return;
+ const m=$('#msgs'),[p,k,id]=route(),o=m&&(p=='chat'?(k=='order'?db.orders:db.tickets).find(x=>x.id==id):db.tickets.find(x=>x.id==S.tk));
+ if(m&&o){if(m.childElementCount!=(o.msgs||[]).filter(x=>!x.note||staff()).length){m.innerHTML=msgs(o.msgs);m.scrollTop=m.scrollHeight;mark(o)}}else if(['admin','me','support'].includes(p))render()},3000);
+
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches&&matchMedia('(hover:hover)').matches){
+ document.addEventListener('mousemove',e=>{const c=e.target.closest('.feat,.pack,.game');if(c){const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform=`perspective(700px) rotateY(${x*14}deg) rotateX(${-y*14}deg) translateZ(10px)`}
+  const h=e.target.closest('.hero'),t=document.querySelector('.tilt');if(h&&t){const r=h.getBoundingClientRect();t.style.transform=`rotateY(${((e.clientX-r.left)/r.width-.5)*30}deg) rotateX(${-((e.clientY-r.top)/r.height-.5)*24}deg)`}});
+ document.addEventListener('mouseout',e=>{const c=e.target.closest?.('.feat,.pack,.game');if(c&&!c.contains(e.relatedTarget))c.style.transform=''})}
+load().then(render);
+</script></body></html>
